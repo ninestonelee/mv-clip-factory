@@ -1,0 +1,11 @@
+{
+  "_comment": "MV Clip Factory — 프롬프트 DB 템플릿. 이미지 파일명을 키로, en/ko 프롬프트를 값으로 작성한다.",
+  "01_scene_name.jpg": {
+    "en": "Animate this illustration. [Describe specific movement, camera, emotion]. 5 seconds.",
+    "ko": "이 일러스트를 애니메이트. [구체적 움직임, 카메라, 감정 기술]. 5초."
+  },
+  "02_scene_name.jpg": {
+    "en": "Animate this illustration. [Describe specific movement, camera, emotion]. 5 seconds.",
+    "ko": "이 일러스트를 애니메이트. [구체적 움직임, 카메라, 감정 기술]. 5초."
+  }
+}

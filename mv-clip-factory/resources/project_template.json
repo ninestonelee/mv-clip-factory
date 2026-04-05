@@ -1,0 +1,16 @@
+{
+  "_comment": "MV Clip Factory — 프로젝트 등록 템플릿. 이 파일을 프로젝트 폴더에 project.json으로 저장하면 허브 서버가 자동 인식합니다.",
+  "name": "프로젝트 이름",
+  "slug": "project-slug",
+  "subtitle": "한 줄 설명",
+  "description": "상세 설명",
+  "color": "#4A90D9",
+  "image_dir": "images",
+  "clip_dir": "clips",
+  "prompts_file": "prompts.json",
+  "type": "mv-clip",
+  "created": "2026-01-01",
+  "status": "in_progress",
+  "style": "cinematic realism",
+  "music_source": "music.mp3"
+}
